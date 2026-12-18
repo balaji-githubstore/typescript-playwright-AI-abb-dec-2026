@@ -1,0 +1,71 @@
+XPath 
+Absolute XPath (not recommended) - /html/body/nav/div/div/ul[2]/li[2]/a 
+
+Relative XPath - 
+//tagname[@attribute='']
+//tagname[text()='']
+
+Contains
+//tagname[contains(@attribute,'')]
+//tagname[contains(text(),'')]
+
+grouping of xpath - starts at 1
+(//a[text()='Book a Free Demo'])[1]
+
+upload
+//input[@type='file']
+
+Example: verify in chrome - ctrl+f
+//input[@id='Form_getForm_FullName']
+//input[@value='Get a Free Demo']
+//button[@id='CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll']
+//button[text()='Allow all']
+//select[@name='NoOfEmployees']
+//a[contains(@href,'orangehrm.com')]
+//a[contains(text(),'OrangeHRM')]
+//p[contains(text(),'most popular')]
+
+//input[@name='firstName']
+
+locator --> {
+<input type="text" name="FullName" class="text" id="Form_getForm_FullName" tabindex="1" placeholder="Full Name*">
+}
+
+---------------------------
+CSS selector 
+#id 
+tagname[attribute='']
+
+
+Example:
+
+input[name='firstName']
+
+
+
+------------------------------------------------------
+admin, pass, English (Indian), Calendar
+accountant, accountant, English (Indian), Calendar
+
+
+
+
+[
+{},
+{}
+
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
