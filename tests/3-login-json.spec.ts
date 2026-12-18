@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 import { JsonUtils } from "../utils/json-utils.js";
 
-// data driven using typescript file (data-source.ts)
+// data driven using json file 
 test.describe("verify login functionality", () => {
 
     const validLoginData=JsonUtils.getJsonValue("validLoginData");
