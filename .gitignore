@@ -383,3 +383,7 @@ vite.config.ts.timestamp-*
 .nx/migrate-runs
 
 /node_modules
+playwright-report/data/
+playwright-report/trace/
+playwright-report/test-results/
+test-results/

@@ -4,12 +4,12 @@ import { test, expect } from "@playwright/test";
 test.describe("login UI tests", () => {
 
     test("verify title", async ({ page }) => {
-        await page.goto("https://demo.openemr.io/b/openemr/");
+        await page.goto("");
         await expect(page).toHaveTitle("OpenEMR Login");
     });
 
     test("verify header", async ({ page }) => {
-        await page.goto("https://demo.openemr.io/b/openemr/");
+        await page.goto("");
         // assert the header - The most popular open-source Electronic Health Record and Medical Practice Management solution.
 
         await expect(page.locator("xpath=//p[contains(text(),'most popular')]"))
@@ -17,7 +17,7 @@ test.describe("login UI tests", () => {
     });
 
     test("verify placeholder", async ({ page }) => {
-        await page.goto("https://demo.openemr.io/b/openemr/");
+        await page.goto("");
 
         await expect(page.locator("xpath=//input[@id='authUser']")).toHaveAttribute("placeholder", "Username");
         await expect(page.locator("xpath=//input[@id='clearPass']")).toHaveAttribute("placeholder", "Password");
