@@ -1,0 +1,30 @@
+{
+    "validLoginData": [
+        {
+            "username": "accountant",
+            "password": "accountant",
+            "languageLabel": "English (Indian)",
+            "expectedValue": "Calendar"
+        },
+        {
+            "username": "physician",
+            "password": "physician",
+            "languageLabel": "English (Indian)",
+            "expectedValue": "Calendar"
+        }
+    ],
+    "invalidLoginData": [
+        {
+            "username": "john",
+            "password": "john123",
+            "languageLabel": "English (Indian)",
+            "expectedError": "Invalid username or password"
+        },
+        {
+            "username": "saul",
+            "password": "saul123",
+            "languageLabel": "English (Indian)",
+            "expectedError": "Invalid username or password"
+        }
+    ]
+}
