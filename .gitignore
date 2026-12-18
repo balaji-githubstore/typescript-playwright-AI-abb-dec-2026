@@ -389,3 +389,4 @@ playwright-report/test-results/
 test-results/
 # Playwright CLI output (may contain credentials)
 .playwright-cli/
+secret.json
