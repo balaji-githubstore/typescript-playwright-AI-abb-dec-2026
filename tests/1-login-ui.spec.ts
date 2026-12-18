@@ -23,5 +23,10 @@ test.describe("login UI tests", () => {
         await expect(page.locator("xpath=//input[@id='clearPass']")).toHaveAttribute("placeholder", "Password");
     });
     
+    test("verify acknowledgments link text", async ({ page }) => {
+        await page.goto("");
+        await expect(page.getByRole("link", { name: "Acknowledgments, Licensing and Certification" }))
+            .toHaveText("Acknowledgments, Licensing and Certification");
+    });
 });
 

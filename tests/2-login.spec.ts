@@ -34,4 +34,19 @@ test.describe("verify login functionality", () => {
         });
     }
 
+    test("verify Acknowledgments, Licensing and Certification link opens", async ({ page }) => {
+
+        await page.goto("https://demo.openemr.io/b/openemr/");
+
+        // the link opens in a new tab
+        const [popup] = await Promise.all([
+            page.waitForEvent("popup"),
+            page.getByRole("link", { name: "Acknowledgments, Licensing and Certification" }).click(),
+        ]);
+
+        await popup.waitForLoadState();
+        await expect(popup).toHaveURL(/acknowledge_license_cert\.html$/);
+        await expect(popup).toHaveTitle("Acknowledgments, Licensing and Certification");
+    });
+
 });
