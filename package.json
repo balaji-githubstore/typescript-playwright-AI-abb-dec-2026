@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@google/genai": "^3.11.1",
     "playwright": "^1.66.0",
     "typescript": "^7.0.2"
   }
